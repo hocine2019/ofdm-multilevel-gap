@@ -12,6 +12,15 @@ g  = (Hf(1:P.N).').^2 / P.Pnoise;
 [bp, Pp] = lib.alloc_proposed(g, P);
 [bc, Pc] = lib.alloc_constant(g, P);
 
+% --- loading parameters L_max (b-bar), c, d, as in revlib/alloc_proposed --
+[Lp, cp, dp, Btp] = loading_params(g, P, P.Gap_l);
+[Lc, cc, dc, Btc] = loading_params(g, P, P.Gap_const*ones(1,P.bmax));
+fprintf('realization %d : bmax = %d, Btarget = %d\n', REALIZATION, P.bmax, P.Bt);
+fprintf('proposed      : L_max (b-bar) = %d, c = %d, d = %d  (Bt used = %d, max b_k = %d)\n', ...
+        Lp, cp, dp, Btp, max(bp));
+fprintf('constant gap  : L_max (b-bar) = %d, c = %d, d = %d  (Bt used = %d, max b_k = %d)\n\n', ...
+        Lc, cc, dc, Btc, max(bc));
+
 fprintf('bits   : %d / %d\n', sum(bp), sum(bc));
 fprintf('active : %d / %d\n', sum(bp>0), sum(bc>0));
 fprintf('power  : %.3f / %.3f dBm\n', ...
@@ -41,3 +50,18 @@ for i = 1:numel(cand)
 end
 error('Channel file ''%s'' not found.', name);
 end
+
+function [Lmax, c, d, Bt] = loading_params(g, P, Gap)
+% Same computation as alloc_proposed in revlib.m: bit caps (Eq. 20),
+% L_max (Eq. 21), feasible rate, then c and d (Eq. 32).
+cap  = min(P.bmax, floor(log2(1 + (P.Pbar*g(:).')./Gap(:))));
+Lmax = max(cap(:));
+bfeas = zeros(1, numel(g));
+for l = 1:numel(Gap)
+    bfeas(cap(l,:) >= l) = l;
+end
+Bt = min(P.Bt, sum(bfeas));
+if Lmax < 1, c = 0; d = 0; return; end
+c = floor(Bt/Lmax);  d = mod(Bt, Lmax);
+end
+

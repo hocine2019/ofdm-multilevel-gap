@@ -1,8 +1,20 @@
 # Adaptive bit and power loading for OFDM with a multi-level SNR gap
 
-MATLAB code accompanying the paper *Adaptive Bit and Power Loading for OFDM
-Systems with Multi-Level SNR Gap*, by H. Ait-Saadi, N. Amirouche and
-F. Zoubiri (Laboratoire DIC, University of Blida 1, Algeria).
+MATLAB code accompanying the paper:
+
+> **Adaptive bit and power loading for OFDM systems with multi-level SNR gap**<br>
+> Hocine Ait-Saadi, Nesrine Amirouche, Fatiha Zoubiri<br>
+> *Telecommunication Systems*, Springer Nature, 2026.<br>
+> DOI: [10.1007/s11235-026-01560-7](https://doi.org/10.1007/s11235-026-01560-7)<br>
+> Received 23 March 2026, accepted 14 November 2026.
+
+### Authors
+
+| Author | Affiliation | Contact |
+| --- | --- | --- |
+| Hocine Ait-Saadi (corresponding author) | Laboratoire DIC, Department of Electronics, University Saad Dahlab Blida 1, Algeria | aitsaadi_hocine@univ-blida.dz · ORCID [0000-0001-6954-0847](https://orcid.org/0000-0001-6954-0847) |
+| Nesrine Amirouche | Laboratoire DIC, Department of Electronics, University Saad Dahlab Blida 1, Algeria | amirouche_nesrine@univ-blida.dz |
+| Fatiha Zoubiri | Laboratoire DIC, University Saad Dahlab Blida 1, Algeria | fatihazoubiri77@gmail.com |
 
 Most discrete bit-loading algorithms assume a single SNR gap, independent of
 the constellation carried by each sub-channel. That assumption holds for
@@ -94,8 +106,26 @@ parameter. No value is hard-coded anywhere else.
 
 ## Citing
 
-If this code is useful to you, please cite the paper. The reference will be
-added here once the article is published.
+If this code is useful to you, please cite the paper:
+
+H. Ait-Saadi, N. Amirouche, and F. Zoubiri, "Adaptive bit and power loading
+for OFDM systems with multi-level SNR gap," *Telecommunication Systems*, 2026,
+doi: 10.1007/s11235-026-01560-7.
+
+```bibtex
+@article{AitSaadi2026multigap,
+  author  = {Ait-Saadi, Hocine and Amirouche, Nesrine and Zoubiri, Fatiha},
+  title   = {Adaptive bit and power loading for {OFDM} systems with multi-level {SNR} gap},
+  journal = {Telecommunication Systems},
+  year    = {2026},
+  publisher = {Springer Nature},
+  doi     = {10.1007/s11235-026-01560-7},
+  url     = {https://doi.org/10.1007/s11235-026-01560-7}
+}
+```
+
+Volume, issue and page numbers will be added once the article is assigned
+to an issue.
 
 ## License
 

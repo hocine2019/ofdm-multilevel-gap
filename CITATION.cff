@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Adaptive bit and power loading for OFDM with a multi-level SNR gap (MATLAB code)"
+authors:
+  - family-names: Ait-Saadi
+    given-names: Hocine
+    affiliation: "Laboratoire DIC, Department of Electronics, University Saad Dahlab Blida 1, Algeria"
+    orcid: "https://orcid.org/0000-0001-6954-0847"
+  - family-names: Amirouche
+    given-names: Nesrine
+    affiliation: "Laboratoire DIC, Department of Electronics, University Saad Dahlab Blida 1, Algeria"
+  - family-names: Zoubiri
+    given-names: Fatiha
+    affiliation: "Laboratoire DIC, University Saad Dahlab Blida 1, Algeria"
+license: MIT
+repository-code: "https://github.com/hocine2019/ofdm-multilevel-gap"
+preferred-citation:
+  type: article
+  title: "Adaptive bit and power loading for OFDM systems with multi-level SNR gap"
+  authors:
+    - family-names: Ait-Saadi
+      given-names: Hocine
+      orcid: "https://orcid.org/0000-0001-6954-0847"
+    - family-names: Amirouche
+      given-names: Nesrine
+    - family-names: Zoubiri
+      given-names: Fatiha
+  journal: "Telecommunication Systems"
+  publisher:
+    name: "Springer Nature"
+  year: 2026
+  doi: "10.1007/s11235-026-01560-7"

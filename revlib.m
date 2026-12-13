@@ -566,7 +566,7 @@ end
 function out = achieved_ser(b, Pk, g, P)
 %ACHIEVED_SER  Symbol error rate actually obtained on each sub-channel.
 %
-.
+%
 %
 %   OUTPUT struct
 %     .ser_k      1xN achieved SER (NaN on unused sub-channels)
