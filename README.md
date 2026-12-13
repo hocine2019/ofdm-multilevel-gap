@@ -34,6 +34,7 @@ No other dependency.
 | --- | --- |
 | `plot_allocation.m` | bit allocation on one channel realization, proposed scheme against a constant gap |
 | `plot_allocation_bmax.m` | the same realization at two constellation ceilings and two target rates |
+| `plot_ser_figures.m` | Figs. 4 and 5 of the paper: SER violations of the constant gap and achieved SER per modulation level, over the 1000 realizations |
 | `config_params.m` | every system, channel and algorithm parameter; the only place to edit |
 | `revlib.m` | function library: constellations, reference gap, allocators, error-rate evaluation |
 | `data/h_finale.mat` | 1000 UWB CM1 channel impulse responses (Saleh–Valenzuela, residential LOS) |
@@ -45,6 +46,7 @@ From this directory:
 ```matlab
 >> plot_allocation
 >> plot_allocation_bmax
+>> plot_ser_figures
 ```
 
 Each script prints a short summary and draws one figure. The channel
